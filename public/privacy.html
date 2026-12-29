@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#173d2b">
+<title>Privacy Policy — KisanSetu</title>
+<style>
+  :root { --green:#176b43; --deep:#123d2b; --ink:#17251d; --muted:#56665d; --bg:#f4f7f5; --card:#ffffff; --line:#dce5df; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif; background:var(--bg); color:var(--ink); line-height:1.65; }
+  header { background:var(--deep); color:#fff; padding:22px 18px; }
+  .wrap { max-width:820px; margin:0 auto; padding:0 18px; }
+  header .wrap { display:flex; align-items:center; justify-content:space-between; gap:12px; flex-wrap:wrap; }
+  .brand { display:flex; align-items:center; gap:10px; font-weight:700; font-size:18px; text-decoration:none; color:#fff; }
+  header nav a { color:#d8efe2; text-decoration:none; font-size:14px; margin-left:14px; }
+  header nav a:hover { text-decoration:underline; }
+  main { padding:28px 0 48px; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:16px; padding:28px; box-shadow:0 4px 18px rgba(18,61,43,.06); }
+  h1 { margin:0 0 6px; font-size:26px; color:var(--deep); }
+  .meta { color:var(--muted); font-size:13px; margin:0 0 22px; }
+  h2 { font-size:18px; color:var(--green); margin:24px 0 8px; }
+  p, li { font-size:15px; }
+  ul { padding-left:20px; margin:8px 0; }
+  .box { background:#edf5f0; border-left:4px solid var(--green); border-radius:8px; padding:12px 16px; margin:16px 0; font-size:14px; }
+  footer { text-align:center; color:var(--muted); font-size:13px; padding:0 18px 36px; }
+  footer a { color:var(--green); }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <a class="brand" href="/">🌱 KisanSetu</a>
+    <nav>
+      <a href="/login">Log in</a>
+      <a href="/terms">Terms</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap">
+  <article class="card">
+    <h1>Privacy Policy</h1>
+    <p class="meta">Last updated: 29 December 2026</p>
+
+    <p>KisanSetu helps Karnataka farmers get simple farming guidance in English, Kannada, and Hindi. This page explains what data is used, why it is used, and how you can control or delete it.</p>
+
+    <h2>1. Account &amp; Sign-In</h2>
+    <p>We use <strong>Firebase Authentication</strong> to let you sign in with email/password or Google. We receive your account ID, email address, and display name to keep your chats private to your account.</p>
+
+    <h2>2. Chats, Preferences &amp; Storage</h2>
+    <ul>
+      <li>Your chat messages, saved crop timetables, and settings are stored in <strong>MongoDB</strong> linked only to your verified account ID.</li>
+      <li>A local copy of your chats and preferences is kept on your device so basic offline answers can work. When you log out, KisanSetu clears your local chats, saved browser photos, preferences, location, and active audio.</li>
+    </ul>
+
+    <h2>3. AI Replies, Voice &amp; Crop Photos</h2>
+    <ul>
+      <li>Questions, crop photos you attach, and text sent for voice playback are processed using the <strong>Google Gemini API</strong> with interaction storage disabled (<code>store: false</code>).</li>
+      <li>Before opening the camera or saving a photo in your browser gallery, KisanSetu asks for your permission.</li>
+    </ul>
+
+    <h2>4. Location &amp; Weather</h2>
+    <ul>
+      <li>If you allow browser location, your latitude and longitude are sent only for that request to find nearby farming services or fetch local weather from <strong>Open-Meteo</strong>.</li>
+      <li><strong>KisanSetu never saves GPS coordinates</strong> in MongoDB, chat history, share links, or server logs. You can turn location off at any time using the Location button.</li>
+    </ul>
+
+    <h2>5. WhatsApp Sharing</h2>
+    <p>When you share a chat through WhatsApp, the chat text (or a compressed <code>#share=</code> link without GPS coordinates) is opened in WhatsApp. Anyone who receives or forwards that link can read the shared chat.</p>
+
+    <h2>6. Deleting Your Data</h2>
+    <p>You can delete individual chats, delete all chats under <em>Settings → Data controls</em>, or permanently delete your account under <em>Settings → Profile → Delete account</em>. Account deletion removes your saved MongoDB data first and then removes your Firebase sign-in account.</p>
+
+    <div class="box">
+      <strong>ಕನ್ನಡ ಸಾರಾಂಶ:</strong> KisanSetu ನಿಮ್ಮ ಖಾತೆಗೆ Firebase Authentication, ಚಾಟ್‌ಗಳಿಗಾಗಿ MongoDB, ಕೃಷಿ ಉತ್ತರ/ಧ್ವನಿಗಾಗಿ Google Gemini API ಮತ್ತು ಹವಾಮಾನಕ್ಕಾಗಿ Open-Meteo ಬಳಸುತ್ತದೆ. ನಿಮ್ಮ GPS ಸ್ಥಳವನ್ನು ನಾವು ಎಂದಿಗೂ ಉಳಿಸುವುದಿಲ್ಲ. ಲಾಗ್ ಔಟ್ ಮಾಡಿದಾಗ ಈ ಸಾಧನದಲ್ಲಿರುವ ಚಾಟ್‌ಗಳು, ಫೋಟೋಗಳು ಮತ್ತು ಸೆಟ್ಟಿಂಗ್‌ಗಳು ಅಳಿಸಲ್ಪಡುತ್ತವೆ. ನೀವು ಯಾವಾಗ ಬೇಕಾದರೂ ಸೆಟ್ಟಿಂಗ್ಸ್‌ನಲ್ಲಿ ನಿಮ್ಮ ಖಾತೆ ಮತ್ತು ಡೇಟಾವನ್ನು ಶಾಶ್ವತವಾಗಿ ಅಳಿಸಬಹುದು.
+    </div>
+
+    <div class="box">
+      <strong>हिन्दी सारांश:</strong> KisanSetu लॉगिन के लिए Firebase Authentication, चैट सुरक्षित रखने के लिए MongoDB, कृषि उत्तर/आवाज़ के लिए Google Gemini API और मौसम के लिए Open-Meteo का उपयोग करता है। हम आपके GPS निर्देशांक कभी सेव नहीं करते। लॉग आउट करने पर डिवाइस की लोकल चैट, फोटो और सेटिंग्स साफ़ हो जाती हैं। आप सेटिंग्स से कभी भी अपना खाता और डेटा स्थायी रूप से हटा सकते हैं।
+    </div>
+
+    <h2>7. Help &amp; Emergencies</h2>
+    <p>For official farming help in India, call the toll-free Kisan Call Centre at <strong>1800-180-1551</strong>. For pesticide poisoning emergencies, call <strong>112</strong> immediately and go to the nearest hospital.</p>
+  </article>
+</main>
+<footer>
+  <a href="/terms">Terms of Use</a> · <a href="/login">Back to KisanSetu</a>
+</footer>
+</body>
+</html>

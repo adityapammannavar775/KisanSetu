@@ -1,0 +1,6 @@
+{
+  "name": "KisanSetu",
+  "description": "Farming assistant for Karnataka farmers providing crop care, mandi price checks, weather advisories, and government scheme guidance.",
+  "requestFramePermissions": ["microphone", "geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
